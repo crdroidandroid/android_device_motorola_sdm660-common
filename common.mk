@@ -99,14 +99,15 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
 # Display
 PRODUCT_PACKAGES += \
-    android.hardware.graphics.allocator@2.0-impl \
-    android.hardware.graphics.allocator@2.0-service \
     android.hardware.graphics.composer@2.1-service \
-    android.hardware.graphics.mapper@2.0-impl-2.1 \
+    android.hardware.graphics.mapper@3.0-impl-qti-display \
+    android.hardware.graphics.mapper@4.0-impl-qti-display \
     gralloc.sdm660 \
     hwcomposer.qcom \
     libdisplayconfig \
+    libgralloc.qti \
     libvulkan \
+    vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.memtrack-service
 
 # DRM
