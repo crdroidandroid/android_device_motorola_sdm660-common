@@ -223,66 +223,77 @@ vendor/lib64/vendor.qti.gnss@4.0.so|7ba7853e772806f98fe60243542498a146dfe248
 # Graphics
 vendor/bin/hw/vendor.display.color@1.0-service
 vendor/etc/init/vendor.display.color@1.0-service.rc
-# Adreno pinned to V@0502.0 from Honeywell/hon660/hon660:12/94.00.03/0037
-# (sdm660, kernel 4.19): this branch targets the 4.19 kernel KGSL
-vendor/lib/egl/eglSubDriverAndroid.so|3e1c3838ef671984e39b834a366d8ae2f8bb232e
-vendor/lib/egl/libEGL_adreno.so;SYMLINK=vendor/lib/libEGL_adreno.so|1e507b9eee9f7c7e320ad89a1a62ca1104ed887f
-vendor/lib/egl/libGLESv1_CM_adreno.so;DISABLE_CHECKELF|c69609fa91c8150224a8665b8bec777629c5e93f
-vendor/lib/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib/libGLESv2_adreno.so|9b88852f7cd879f1dc713e3bd9b1f35941f1f6e5
+
+# The graphics stack of the Nokia sdm660 devices (LineageOS
+# android_device_nokia_sdm660-common): Adreno, SDM, HDR and Vulkan
+# from HON660 - 96.00.05 (0092)
+# Graphics - from HON660 - 96.00.05 (0092)
+vendor/lib/egl/eglSubDriverAndroid.so|060dba8d1f7bdfb2a2a5cabc6fb7fbfe48473bce
+vendor/lib/egl/libEGL_adreno.so|88e2304085953b5ae669c7ce6faf2badebd68e19
+vendor/lib/egl/libGLESv1_CM_adreno.so|7054722c4681ebd2606919b910acf7227e020f41
+vendor/lib/egl/libGLESv2_adreno.so|f91e7e76aed7bd1d955a94f5f0522daf8b8d98bb
+vendor/lib/egl/libq3dtools_adreno.so|6019ae8a364cd02495aaab20eaa8447d7c6bb765
+vendor/lib/egl/libq3dtools_esx.so|5fcf1cd7aef6ae78c3d10cd2500446a8fed051a3
+vendor/lib/libC2D2.so|b7a6d2743e48d614f4915c76bca74068de129a66
+vendor/lib/libCB.so|baf55bcf8cf894b4fbbcaa1c5b8421d6a4b6d749
+vendor/lib/libOpenCL.so|a1e2335088cd01efdbc56b27f311afaaad18d87d
+vendor/lib/libVkLayer_q3dtools.so|1faf98c2a2b69e30b1fb1dfffd376c79fdf9122c
+vendor/lib/libadreno_utils.so|ee1f3ef7ce3a165247f6ef80ead8c0c2da1e5459
+vendor/lib/libc2d30_bltlib.so|41952af1727dfa131d81a0f77297d26c86adf002
+vendor/lib/libgpudataproducer.so|459763a17cc919392b32e644f24573262bbac79d
+vendor/lib/libgsl.so|39099b6a4d062b00ac657d38c797a703d208726c
+vendor/lib/libllvm-glnext.so|17844b81e93a61fbe81cb04df30a7309b7a7bb8f
+vendor/lib/libllvm-qcom.so|395da6ea6af2d9ad0a719e34b0379b0062a1b99d
+vendor/lib/librs_adreno.so|5bf85e1f671444105323c9f61799c6cf3a0ea075
+vendor/lib/libtinyxml2_1.so|850841dcda03fc62bbc8c0eb67bcceb05232cca8
+vendor/lib64/egl/eglSubDriverAndroid.so|7f60db4fb7f5bb4376c7c43e6c0e95fcd4cfe9b5
+vendor/lib64/egl/libEGL_adreno.so|6496d03bc5fc937d263bd6d120d4a6f3a5ca259e
+vendor/lib64/egl/libGLESv1_CM_adreno.so|cdef8527468889d1972020d7af5e901a0d07247d
+vendor/lib64/egl/libGLESv2_adreno.so|46f1936f421f46cd71b79ec3cff42d46bf14d16a
+vendor/lib64/egl/libq3dtools_adreno.so|9b7cf24c07b69e13245c796fd17e83daca3c8fad
+vendor/lib64/egl/libq3dtools_esx.so|0488e722339b2cafaf7efc2a001609762b3cc90b
+vendor/lib64/libC2D2.so|6279d212cfbec1129278d966b3064beab1249a71
+vendor/lib64/libCB.so|c4434396cb6c2ac5a6d35fa9a04dcc4b3d4b6a91
+vendor/lib64/libOpenCL.so|df73d6045873350b3ef49a8eaaa0c6e5fd958a4c
+vendor/lib64/libVkLayer_q3dtools.so|2c2d01cbfd99c62c044ee544089a51f9028f4095
+vendor/lib64/libadreno_utils.so|c4b0e9cf9924f13f8c156e7e7a83823ca5dc34cf
+vendor/lib64/libc2d30_bltlib.so|2ef436038e8acd4fc5547f9f4136f701c6a8064f
+vendor/lib64/libgpudataproducer.so|0adf0de8b32f53b27dd4893f24983defc1414de9
+vendor/lib64/libgsl.so|d73442ebbe41f9deb1b58b35a962f12c1abf3c69
+vendor/lib64/libllvm-glnext.so|d315c9af3af613da5fb78c9fd60bde93bf01f98c
+vendor/lib64/libllvm-qcom.so|62500997b4526ae07e5ea302300498a39a10e2ad
+vendor/lib64/librs_adreno.so|e1e8c1db5fd06d55498bc235618acb2792174411
+# Graphics (HDR) - from HON660 - 96.00.05 (0092)
+vendor/lib64/libhdr_tm.so|28117de78d64d15d1454a13b50c17b168170e456
+# Graphics (SDM) - from HON660 - 96.00.05 (0092)
+vendor/lib64/libqseed3.so|43119af1a229c256bb1d9af6338b77cbcd5baae7
+vendor/lib64/libsdm-color.so|d0c5d3287256c034437eeb007be068cf67742805
+vendor/lib64/libsdm-diag.so|cfcd838d9ca203e70a5e284b36a274e6b479f485
+vendor/lib64/libsdm-disp-vndapis.so|a5a1ebf08f7c1f4104cbf8ac69d5f42523fdb0fa
+vendor/lib64/libsdmextension.so|9baf67fa56d5c7bb296bf6c4942c253522638dd2
+vendor/lib64/libtinyxml2_1.so|6d602dfd9df770ee6ecdbe0e9d98b8951dd8483d
+# Graphics (Vulkan) - from HON660 - 96.00.05 (0092)
+vendor/lib/hw/vulkan.adreno.so|51a2fa29d87260d90f28704f90601092644660e5
+vendor/lib64/hw/vulkan.adreno.so|be43f039293051cea09fd634ca872545e882175c
+
+# Graphics - the rest
 vendor/lib/egl/libQTapGLES.so
-vendor/lib/egl/libq3dtools_adreno.so;DISABLE_CHECKELF;SYMLINK=vendor/lib/libq3dtools_adreno.so|b25bd28f3582256a2c7c4dfae2a1258fb7b8cb40
-vendor/lib/egl/libq3dtools_esx.so;DISABLE_CHECKELF|1629bfb052e97c88c6a59d1888b16f4466d58b75
-vendor/lib/libC2D2.so|54eb3a8f15ed9cc7d1c815dc4125612052bbb4de
-vendor/lib/libCB.so;DISABLE_CHECKELF|999a06d3a377ec9a56fc0686a7a4929533c5a7ce
-vendor/lib/libOpenCL.so|bdeec9074807de44856cd573b84ab72089202c31
 vendor/lib/libRSDriver_adreno.so
-vendor/lib/libadreno_utils.so|6c4e73e6090d302c3a4dcb66f4ef60a1d7468f95
 vendor/lib/libbccQTI.so
-vendor/lib/libc2d30_bltlib.so|560063f823ba59465233fd19fe23b6d3e63209c7
-vendor/lib/libgsl.so;DISABLE_CHECKELF|4bf8f91a5e3215cdf0e68e689c739a6024982380
-vendor/lib/libllvm-glnext.so|b2c39b452d975f242b19e9a945f86b4bacd8d58a
-vendor/lib/libllvm-qcom.so|0b1ab96746f8d4186f775ad5fdefe18f48dcd690
-vendor/lib/librs_adreno.so;DISABLE_CHECKELF
 vendor/lib/librs_adreno_sha1.so
 vendor/lib/libsdedrm.so
-# SDM pinned to Zebra/helios/helios:14/14-23-05.00-UG-U05-STD-HEL-04/5
-# (sdm660, kernel 4.19, as in pix106 lavender 15-qpr2): the Moto Pie
-# libsdmextension does not match the 4.19 SDM core (with it the composer
-# programs no layer: "Composition strategies exhausted")
 vendor/lib/libqseed3.so|87b37fefb7609474f9d1730c6c6a23c681046fe3
 vendor/lib/libsdm-color.so|408b3a458834a30ed316f50d8bb662b29f16f73e
 vendor/lib/libsdm-diag.so|a83a801ba72e7f94533ba8340f8ebe51f6d4b941
 vendor/lib/libsdm-disp-vndapis.so|16ea053728a1bf0fc6c285c8cf193dcaa9cc6ffc
 vendor/lib/libsdmextension.so|b97d77474f5991d3d038b9633c6ccfda67f3e1ec
-vendor/lib/libtinyxml2_1.so|dfe3efe3a6e5ad5beb6e4e9adb02eef475b421a7
-vendor/lib64/libqseed3.so|0a81db5fc5b762a8fd246dfccd69014662fe35eb
-vendor/lib64/libsdm-color.so|8c997688894a6373787e1eabbb62f719bbb632b4
-vendor/lib64/libsdm-diag.so|1b27bcbdba062afc1d414b30c1efcd08ac4140cf
-vendor/lib64/libsdm-disp-vndapis.so|c8408b9e8d9ee4cf82eb0c0000fb348848ff3c55
-vendor/lib64/libsdmextension.so|9a4342e9417fd7cee2eb4d34c55762c4de6811ae
-vendor/lib64/libtinyxml2_1.so|5bdb5c7785f90ad4ebaa7085a4f83d86567331f9
 vendor/lib/vendor.display.color@1.0.so
 vendor/lib/vendor.display.color@1.1.so
 vendor/lib/vendor.display.color@1.2.so
 vendor/lib/vendor.display.postproc@1.0.so
-vendor/lib64/egl/eglSubDriverAndroid.so|485844f06b144ec82aa6418a3c273c22d832bc6b
-vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|58b069ece70a54f357f355a1fe61d87d64ed5796
-vendor/lib64/egl/libGLESv1_CM_adreno.so;DISABLE_CHECKELF|7fbdf3f0ae57479be477d37c55078087f35405cb
-vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|99d14ff10b115c60786d7df1b52b14dc16081ccd
 vendor/lib64/egl/libQTapGLES.so
-vendor/lib64/egl/libq3dtools_adreno.so;DISABLE_CHECKELF;SYMLINK=vendor/lib64/libq3dtools_adreno.so|827cb4c49585cc266300165763ad24c4e7798f17
-vendor/lib64/egl/libq3dtools_esx.so;DISABLE_CHECKELF|16c2adfce7ca146f9011b4cfcc432ebf5c31e09c
-vendor/lib64/libC2D2.so|851d2be28766ba0a3324c6d8211ea04aa4be319f
-vendor/lib64/libCB.so;DISABLE_CHECKELF|53c5cdc9ae00348379f980fa20c9db0456a3d87c
-vendor/lib64/libOpenCL.so|646a1d784073d5f4c71e5e4b158686ed307e4531
 vendor/lib64/libRSDriver_adreno.so
-vendor/lib64/libadreno_utils.so|af1521fc558947c2d303a31aa26d5eed1476ba54
 vendor/lib64/libbccQTI.so
-vendor/lib64/libc2d30_bltlib.so|bb495ec7d4f9617f54c6a5e9804193aabccdcee2
-vendor/lib64/libgsl.so;DISABLE_CHECKELF|84ee52e9f30d59c371dffc75827236bb832d9fb8
-vendor/lib64/libllvm-glnext.so|0eed402d2d63e6e92878162c5e7a8f0989e6ddf2
-vendor/lib64/libllvm-qcom.so|4a86fcdb10e6e18d6da438f4a7eeaffb033f44b9
-vendor/lib64/librs_adreno.so;DISABLE_CHECKELF
 vendor/lib64/librs_adreno_sha1.so
 vendor/lib64/libsdedrm.so
 vendor/lib64/vendor.display.color@1.0.so
@@ -292,7 +303,6 @@ vendor/lib64/vendor.display.postproc@1.0.so
 
 # Graphics - HDR
 vendor/lib/libhdr_tm.so
-vendor/lib64/libhdr_tm.so
 
 # Graphics - Firmwares
 vendor/firmware/a225_pfp.fw
