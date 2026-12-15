@@ -326,6 +326,11 @@ vendor/firmware/a540_gpmu.fw2
 vendor/firmware/a630_gmu.bin
 vendor/firmware/a630_sqe.fw
 
+# IRQ balance - from HON660 - 96.00.05 (0092)
+# init.qcom.sh starts it on sdm660 only if the binary exists; the
+# configurations are in configs/.
+vendor/bin/msm_irqbalance|9e39bffcabe1dfd1d1a4d004171c7b01179f3ca8
+
 # Listen
 vendor/lib/libgcs-calwrapper.so
 vendor/lib/libgcs-ipc.so
