@@ -4,7 +4,7 @@ Device configuration for Motorola SDM660 Devices
 ================================================
 
 Common tree for the Motorola sdm630/sdm636/sdm660 devices on the sdm660
-4.19 kernel (github.com/moto-sdm660/android_kernel_motorola_sdm660).
+4.19 kernel (github.com/crdroidandroid/android_kernel_motorola_sdm660).
 
 Devices:
 
