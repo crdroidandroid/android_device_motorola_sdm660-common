@@ -5,4 +5,6 @@ allow ueventd self:capability sys_nice;
 # file_contexts; that relabel is only useful while debugging
 dontaudit ueventd { debugfs debugfs_wakeup_sources }:file getattr;
 dontaudit ueventd debugfs:dir { r_dir_perms relabelfrom };
-dontaudit ueventd qti_debugfs:dir relabelto;
+userdebug_or_eng(`
+  dontaudit ueventd qti_debugfs:dir relabelto;
+')
