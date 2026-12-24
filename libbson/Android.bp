@@ -1,0 +1,13 @@
+// The BSON library of the MongoDB C driver, needed by the camera blobs
+// libzaf_core/libzaf_algs. Imported from LineageOS/android_external_bson
+// (lineage-22.2, ec09ff2), which LineageOS dropped with its last user.
+
+cc_library_shared {
+    name: "libbson",
+    vendor_available: true,
+    srcs: [
+        "bson.c",
+        "numbers.c",
+    ],
+    cflags: ["-DMONGO_HAVE_STDINT"],
+}
