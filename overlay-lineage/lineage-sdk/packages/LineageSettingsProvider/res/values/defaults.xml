@@ -17,4 +17,9 @@
 <resources>
     <!-- Defaults for LineageSettings.Global.DEV_FORCE_SHOW_NAVBAR -->
     <integer name="def_force_show_navbar">1</integer>
+
+    <!-- Default for Settings.Global.DISABLE_WINDOW_BLURS: blurs are too
+         expensive for the Adreno 5xx GPUs, so they start off. Users can
+         still turn them on in Accessibility. -->
+    <integer name="def_disable_window_blurs">1</integer>
 </resources>
