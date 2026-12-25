@@ -88,6 +88,12 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-service \
     libgrallocutils_legacy
 
+# Linked into the camera blobs by each device's extract-files.py: every
+# sdm660 Motorola ships libS5k2l7Pdaf and libmmcamera_interface.
+PRODUCT_PACKAGES += \
+    libcamera_media_shim \
+    libcamera_pdaf_shim
+
 # Dalvik
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 

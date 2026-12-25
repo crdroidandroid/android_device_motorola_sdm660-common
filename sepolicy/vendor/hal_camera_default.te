@@ -14,3 +14,9 @@ get_prop(hal_camera_default, bootanim_system_prop)
 get_prop(hal_camera_default, camera_prop)
 get_prop(hal_camera_default, boot_status_prop)
 hal_client_domain(hal_camera_default, hal_graphics_allocator)
+
+# libcamera_media_shim looks up /sys/bus/media/devices/mediaN and
+# /sys/class/video4linux/videoN to tell a node ueventd has not made yet
+# from one that does not exist.
+allow hal_camera_default sysfs:dir search;
+allow hal_camera_default sysfs:lnk_file getattr;

@@ -1,0 +1,7 @@
+# The renamed import of libmmcamera_interface.so is unversioned.
+{
+  global:
+    camshim___open2;
+  local:
+    *;
+};

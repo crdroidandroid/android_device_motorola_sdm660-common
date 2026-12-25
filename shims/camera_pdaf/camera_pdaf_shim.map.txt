@@ -1,0 +1,7 @@
+# The renamed import keeps the LIBC version of pthread_create.
+LIBC {
+  global:
+    camshim_create;
+  local:
+    *;
+};

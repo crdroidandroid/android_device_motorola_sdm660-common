@@ -1,0 +1,16 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libcamera_media_shim",
+    srcs: ["camera_media_shim.c"],
+    shared_libs: [
+        "libdl",
+        "liblog",
+    ],
+    version_script: "camera_media_shim.map.txt",
+    compile_multilib: "32",
+    vendor: true,
+}
