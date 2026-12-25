@@ -52,6 +52,14 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib/libgralloc1.so;DISABLE_CHECKELF
 vendor/lib/libmot_gpu_mapper.so|6e82d77ccba4938dc27790f410d04de61688c309|9bc139abd1045795f5c75a12609258872480c534
 
+# Camera - byte-identical on payton, evert, beckham and chef; the CPP
+# firmware on lake too
+vendor/firmware/cpp_firmware_v1_12_0.fw
+vendor/lib/libdualcameraddm.so
+vendor/lib/libvideobokeh.so
+vendor/lib64/libdualcameraddm.so
+vendor/lib64/libvideobokeh.so
+
 # CNE
 product/etc/permissions/vendor.qti.hardware.data.connection-V1.0-java.xml:system_ext/etc/permissions/vendor.qti.hardware.data.connection-V1.0-java.xml
 product/etc/permissions/vendor.qti.hardware.data.connection-V1.1-java.xml:system_ext/etc/permissions/vendor.qti.hardware.data.connection-V1.1-java.xml

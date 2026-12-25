@@ -81,6 +81,13 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libgui_shim.so'),
     'vendor/bin/pm-service': blob_fixup()
         .add_needed('libutils-v33.so'),
+    (
+        'vendor/lib/libdualcameraddm.so',
+        'vendor/lib/libvideobokeh.so',
+        'vendor/lib64/libdualcameraddm.so',
+        'vendor/lib64/libvideobokeh.so',
+    ): blob_fixup()
+        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     # Kernel 4.19 only has the rtnetlink rmnet driver; without this netmgrd
     # loops forever trying the legacy rmnet_data netlink interface and never
     # creates the data links.
