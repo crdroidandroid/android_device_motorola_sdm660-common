@@ -133,6 +133,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
+# FM
+PRODUCT_PACKAGES += \
+    FM2
+
 # GMS
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
