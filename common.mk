@@ -110,6 +110,17 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.memtrack-service
 
+# Dependencies of the Adreno V@0502.0 blobs (see proprietary-files.txt)
+PRODUCT_PACKAGES += \
+    android.hardware.graphics.mapper@3.0.vendor \
+    android.hardware.graphics.mapper@4.0.vendor \
+    libgralloctypes.vendor \
+    vendor.qti.hardware.display.mapper@2.0.vendor \
+    vendor.qti.hardware.display.mapper@3.0.vendor \
+    vendor.qti.hardware.display.mapper@4.0.vendor \
+    vendor.qti.hardware.display.mapperextensions@1.0.vendor \
+    vendor.qti.hardware.display.mapperextensions@1.1.vendor
+
 # ppd (mm-pp-dpps) reads the ambient light through the framework's
 # HIDL sensor manager
 PRODUCT_PACKAGES += \
