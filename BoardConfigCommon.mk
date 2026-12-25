@@ -53,6 +53,10 @@ BOARD_USES_ALSA_AUDIO := true
 # GPS
 BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE := $(TARGET_BOARD_PLATFORM)
 
+# Graphics
+# HWUI renders with Vulkan on the Adreno V@0502.0 driver of the vendor tree
+TARGET_USES_VULKAN := true
+
 # HIDL
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
     $(PLATFORM_PATH)/framework_compatibility_matrix.xml \
