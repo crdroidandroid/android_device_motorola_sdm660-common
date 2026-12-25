@@ -133,6 +133,24 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
+# Front fingerprint sensor
+# payton and evert have an FPC sensor under the screen that doubles as a
+# navigation key. Set TARGET_HAS_FRONT_FINGERPRINT before inheriting this
+# file: product variables such as PRODUCT_DEVICE are not visible here.
+ifeq ($(TARGET_HAS_FRONT_FINGERPRINT),true)
+DEVICE_PACKAGE_OVERLAYS += \
+    $(LOCAL_PATH)/overlay-front-fingerprint
+
+PRODUCT_PACKAGES += \
+    FingerprintNavigation \
+    MotoPocketMode \
+    vendor.lineage.touch-service.sdm660
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/idc/uinput-fpc.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/uinput-fpc.idc \
+    $(LOCAL_PATH)/configs/keylayout/uinput-fpc.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpc.kl
+endif
+
 # FM
 PRODUCT_PACKAGES += \
     FM2
