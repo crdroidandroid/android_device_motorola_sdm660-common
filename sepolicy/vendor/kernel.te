@@ -1,5 +1,9 @@
 r_dir_file(kernel, debugfs_wlan)
-allow kernel self:socket create;
+
+# The diag driver talks to the modem over QRTR sockets that the kernel creates.
+# The QTI policy only allows them in debuggable builds, and in user builds the
+# modem's diag task starves and its watchdog restarts the modem in a loop.
+allow kernel self:{ socket qipcrtr_socket } create_socket_perms_no_ioctl;
 
 # The utags driver loads and stores the utags partitions from a kworker
 allow kernel block_device:dir search;
